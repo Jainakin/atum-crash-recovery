@@ -34,3 +34,7 @@ The 404 test covers the case where the lookup finds no match. The attempt stays 
 Start with [the payer](src/payer.ts) for the recovery logic and [the tests](test/recovery.test.ts) for the two outcomes. The fixture uses synthetic funds and a canned payment status, so the checks cover the recovery flow rather than live settlement.
 
 Atum references: [direct payment example](https://github.com/Atum-Labs/examples/tree/main/pgc-make-payments) · [gateway protocol](https://pkg.go.dev/github.com/atum-labs/protocol/schemas/apis/payment-gateway/v1/bindings/go@v0.2.1).
+
+## Video source
+
+The editable Remotion project lives in [`video/`](video/README.md). Its silent cuts render from this checkout. Narrated cuts use a WAV or MP3 you supply locally.

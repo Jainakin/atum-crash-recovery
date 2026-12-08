@@ -1,0 +1,58 @@
+.cookbook-hook .hook-first { font-size: 128px; }
+.cookbook-hook .hook-second { font-size: 104px; }
+
+.cookbook-save-title { position: absolute; left: 130px; top: 167px; }
+.cookbook-attempt {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1275px;
+  height: 342px;
+  border: 1px solid #47534b;
+  border-radius: 15px;
+  background: #0e1310;
+  box-shadow: 0 38px 100px #0006;
+}
+.cookbook-attempt-head {
+  height: 74px;
+  padding-inline: 43px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.cookbook-saved { color: var(--signal); }
+.cookbook-order {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  position: absolute;
+  top: 99px;
+  left: 43px;
+  color: var(--muted);
+  font: 29px/1.15 var(--mono);
+}
+.cookbook-order strong { color: var(--paper); font-weight: 600; }
+.cookbook-attempt-note {
+  position: absolute;
+  top: 257px;
+  left: 43px;
+  font-size: 39px;
+  color: var(--muted);
+  letter-spacing: -.02em;
+}
+
+.cookbook-payer-icon { display: grid; place-content: center; grid-template-columns: 12px 12px; gap: 7px; }
+.cookbook-payer-icon i { width: 12px; height: 12px; border: 1px solid #a1afa2; border-radius: 2px; }
+.cookbook-payer-icon i:last-child { background: var(--paper); }
+.cookbook-recovery .recovery-heading { font-size: 105px; }
+.cookbook-recovery .calls { margin-top: 216px; }
+.cookbook-payoff .payoff-heading, .cookbook-payoff .payoff-second { font-size: 142px; }
+.cookbook-close-note {
+  margin-top: 90px;
+  padding-top: 27px;
+  border-top: 1px solid #57655a;
+  font-size: 47px;
+  color: var(--muted);
+  letter-spacing: -.025em;
+}

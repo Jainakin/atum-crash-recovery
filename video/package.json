@@ -1,0 +1,26 @@
+{
+  "name": "atum-recovery-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node scripts/capture.mjs",
+    "previews": "node scripts/previews.mjs",
+    "studio": "remotion studio src/index.tsx",
+    "check": "tsc",
+    "render": "remotion render src/index.tsx AtumRecovery out/atum-crash-recovery.mp4 --codec=h264 --pixel-format=yuv420p --crf=17 --concurrency=4",
+    "render:voiceover": "node scripts/render-voiceover.mjs demo",
+    "render:cookbook": "remotion render src/index.tsx AtumCookbook out/atum-payment-cookbook-60fps.mp4 --codec=h264 --pixel-format=yuv420p --crf=16 --concurrency=4",
+    "render:cookbook:voiceover": "node scripts/render-voiceover.mjs cookbook"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "stdout": "ATUM crash-recovery demo (loopback fixture; synthetic funds only)\n\n1. Persisted order_42 and req_01 before submit.\n2. Fixture accepted one payment, withheld its response, and the payer was killed.\n3. The restarted payer resolved req_01 -> pay_fixture_req_01 with the Atum SDK.\n4. Read-only status returned completed.\n\nAssertions:\n  submits=1 records=1\n  recovery_gateway_writes=0\n  resolve_reads=1 status_reads=1\n\nPASS: recovery reconciled the original payment without a second submit.\n",
+  "persisted": "1. Persisted order_42 and req_01 before submit.",
+  "accepted": "2. Fixture accepted one payment, withheld its response, and the payer was killed.",
+  "orderRef": "order_42",
+  "requestId": "req_01",
+  "paymentId": "pay_fixture_req_01",
+  "sdkVersion": "6.0.0"
+}

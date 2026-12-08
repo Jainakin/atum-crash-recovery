@@ -18,5 +18,12 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            video/package-lock.json
       - run: npm ci
       - run: npm run check
+      - run: npm ci --prefix video
+      - run: npm --prefix video run check
+      - run: npm --prefix video run capture
+      - run: git diff --exit-code -- video/src/demo-run.json
